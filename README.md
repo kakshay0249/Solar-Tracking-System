@@ -49,16 +49,13 @@ The **Solar Tracking System** is an automatic **dual-axis** photovoltaic trackin
 ```text
 Solar-Tracking-System/
 ├── Solar_Tracking_System_Project_Report.pdf          # Complete 18-page report with GitHub QR page (Page 12)
+├── IMG-20261208-WA0047.jpg                           # Scannable QR code for this GitHub repository
 ├── src/
 │   └── arduino/solar_tracker/
 │       └── solar_tracker.ino                         # Dual-axis LDR + servo controller (Arduino IDE)
 ├── docs/
 │   ├── circuit_and_wiring.md                         # Components, pin plan, and safety checklist
 │   └── testing_and_observation_sheet.md              # Calibration steps, formulas, and 09:00-16:00 test log
-├── qr/
-│   ├── GitHub_Repo_QR.png                            # Scannable QR code for this GitHub repository
-│   ├── GitHub_Repo_QR_Page.pdf                       # Standalone printable QR appendix page
-│   └── GitHub_Repo_QR_Page.png                       # High-res 300 DPI lossless PNG of the QR page
 ├── .gitignore
 └── README.md
 ```

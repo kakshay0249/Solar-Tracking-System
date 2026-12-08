@@ -1,0 +1,19 @@
+# Raw scanned report photos (compiled into Solar_Tracking_System_Project_Report_With_QR.pdf)
+WhatsApp Image *.jpeg
+[0-9].jpeg
+[0-9][0-9].jpeg
+
+# OS / IDE temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.bak
+
+# Arduino build outputs
+build/
+.pio/
+.vscode/
+*.hex
+*.elf
+*.bin

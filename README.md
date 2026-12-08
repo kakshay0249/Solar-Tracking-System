@@ -48,7 +48,7 @@ The **Solar Tracking System** is an automatic **dual-axis** photovoltaic trackin
 
 ```text
 Solar-Tracking-System/
-├── Solar_Tracking_System_Project_Report_With_QR.pdf  # Complete 18-page report with GitHub QR page (Page 12)
+├── Solar_Tracking_System_Project_Report.pdf          # Complete 18-page report with GitHub QR page (Page 12)
 ├── src/
 │   └── arduino/solar_tracker/
 │       └── solar_tracker.ino                         # Dual-axis LDR + servo controller (Arduino IDE)
